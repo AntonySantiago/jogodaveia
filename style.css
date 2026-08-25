@@ -1,0 +1,67 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: #eee;
+}
+
+main {
+    width: 400px;
+    padding: 30px;
+    text-align: center;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #aaa;
+}
+
+button {
+    padding: 12px 18px;
+    margin: 5px;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input {
+    width: 170px;
+    padding: 12px;
+    margin-top: 20px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+#jogo {
+    display: none;
+}
+
+#tabuleiro {
+    width: 300px;
+    height: 300px;
+    margin: 25px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+}
+
+#tabuleiro button {
+    margin: 0;
+    padding: 0;
+    font-size: 55px;
+    font-weight: bold;
+    background: #ddd;
+}
+
+#jogarNovamente,
+#sairSala {
+    display: none;
+}
